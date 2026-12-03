@@ -1,6 +1,6 @@
 This is my personal site built with [Astro](https://astro.build) and deployed as a [worker](https://workers.cloudflare.com/).
 
-Use Node 24.22.1 (see `.node-version`) and pnpm 11.25.0. Install with `pnpm install --frozen-lockfile` and build with `pnpm build`. The pnpm lockfile is the dependency source of truth; the old Bun lockfile was removed during the security update.
+Use Node 26.14.0 (see `.node-version`) and pnpm 12.26.0. Install with `pnpm install --frozen-lockfile` and build with `pnpm build`. The pnpm lockfile is the dependency source of truth; the old Bun lockfile was removed during the security update.
 
 ---
 
